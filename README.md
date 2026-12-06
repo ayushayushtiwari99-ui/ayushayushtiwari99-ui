@@ -1,6 +1,6 @@
 <!-- Header Banner & Typing Animation -->
 <div align="center">
-  <img width="100%" src="https://vercel.app" alt="Header Banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Hi%20there,%20I'm%20Ayush%20👋&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20AI%20Builder&descAlignY=58&descSize=18" alt="Header Banner" />
   <br/>
   <img src="https://demolab.com" alt="Typing SVG" />
   <br/><br/>
