@@ -34,8 +34,8 @@ const ayush = {
   <h4>🤖 AI, ML & Full-Stack Arsenal</h4>
   <img src="https://skillicons.dev/icons?i=cpp,py,js,ts,react,nextjs,redux,nodejs,express,mongodb,mysql,appwrite,tailwind,git,github,postman&perline=8" alt="Tech Stack" />
   <br/><br/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=ayushayushtiwari99-ui&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ayushayushtiwari99-ui&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=ayushayushtiwari99-ui&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub Stats" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ayushayushtiwari99-ui&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" />
   <br/>
   <img src="https://streak-stats.demolab.com/?user=ayushayushtiwari99-ui&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </div>
